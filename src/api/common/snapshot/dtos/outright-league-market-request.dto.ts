@@ -3,9 +3,9 @@ import { BaseEntity } from '@entities';
 /**
  * GetOutrightLeagueMarketRequestDto class for sending request
  * to get outright league market from the API.
- * @param timestamp The Unix timestamp of the snapshot (seconds since epoch)
- * @param fromDate The Unix timestamp for the start date of the snapshot (seconds since epoch)
- * @param toDate The Unix timestamp for the end date of the snapshot (seconds since epoch)
+ * @param timestamp The Unix timestamp of the snapshot (seconds or milliseconds since epoch; the server accepts both)
+ * @param fromDate The Unix timestamp for the start date of the snapshot (seconds or milliseconds since epoch; the server accepts both)
+ * @param toDate The Unix timestamp for the end date of the snapshot (seconds or milliseconds since epoch; the server accepts both)
  * @param sports The sport IDs to filter the outright league market
  * @param locations The location IDs to filter the outright league market
  * @param leagues The league IDs to filter the outright league market

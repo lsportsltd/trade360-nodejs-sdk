@@ -7,9 +7,9 @@ import { HttpRequestDto } from '@api/common/dtos';
  * to get outright fixture from the API. It extends the
  * HttpRequestDto class and contains the properties
  * for the request to get outright fixture from the API.
- * @param timestamp The Unix timestamp of the snapshot (seconds since epoch)
- * @param fromDate The Unix timestamp for the start date of the snapshot (seconds since epoch)
- * @param toDate The Unix timestamp for the end date of the snapshot (seconds since epoch)
+ * @param timestamp The Unix timestamp of the snapshot (seconds or milliseconds since epoch; the server accepts both)
+ * @param fromDate The Unix timestamp for the start date of the snapshot (seconds or milliseconds since epoch; the server accepts both)
+ * @param toDate The Unix timestamp for the end date of the snapshot (seconds or milliseconds since epoch; the server accepts both)
  * @param sports The sport IDs to filter the outright fixture
  * @param locations The location IDs to filter the outright fixture
  * @param leagues The league IDs to filter the outright fixture
