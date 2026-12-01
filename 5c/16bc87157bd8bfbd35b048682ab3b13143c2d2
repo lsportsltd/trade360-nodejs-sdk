@@ -1,0 +1,65 @@
+src/api/common/snapshot/dtos/event-request.dto.ts
+  s_8cbef9f0536fb6::t_c08b5595907b94 7-9
+src/api/common/snapshot/dtos/fixture-request.dto.ts
+  s_8cbef9f0536fb6::t_3b1784228f65e1 6-8
+src/api/common/snapshot/dtos/inplay-event-request.dto.ts
+  s_8cbef9f0536fb6::t_bb6057dee8e7a9 7-9
+src/api/common/snapshot/dtos/livescore-request.dto.ts
+  s_8cbef9f0536fb6::t_b41cfbd51f543f 6-8
+src/api/common/snapshot/dtos/market-request.dto.ts
+  s_8cbef9f0536fb6::t_4410ae110632a1 6-8
+src/api/common/snapshot/dtos/outright-event-request.dto.ts
+  s_8cbef9f0536fb6::t_1aba8d80998fe0 6-8
+src/api/common/snapshot/dtos/outright-fixture-request.dto.ts
+  s_8cbef9f0536fb6::t_7cb09ce34ec2cb 6-8
+src/api/common/snapshot/dtos/outright-league-market-request.dto.ts
+  s_8cbef9f0536fb6::t_b5c401ca31949c 6-8
+src/api/common/snapshot/dtos/outright-leagues-request.dto.ts
+  s_8cbef9f0536fb6::t_33cfdee28b7961 6-8
+src/api/common/snapshot/dtos/outright-livescore-request.dto.ts
+  s_8cbef9f0536fb6::t_c71db5b2e3d575 6-8
+src/api/common/snapshot/dtos/outright-market-request.dto.ts
+  s_8cbef9f0536fb6::t_7cd962cead801a 6-8
+src/api/common/snapshot/dtos/snapshot-request.dto.ts
+  s_8cbef9f0536fb6::t_620b15f618b6ec 6-8
+src/api/common/snapshot/requests/event-request.ts
+  s_8cbef9f0536fb6::t_88a6e0275bf8a6 10-12
+src/api/common/snapshot/requests/fixture-request.ts
+  s_8cbef9f0536fb6::t_803193b758c449 10-12
+src/api/common/snapshot/requests/inplay-event-request.ts
+  s_8cbef9f0536fb6::t_d3fb2c97bead1f 10-12
+src/api/common/snapshot/requests/livescore-request.ts
+  s_8cbef9f0536fb6::t_ad9133ac59f774 10-12
+src/api/common/snapshot/requests/market-request.ts
+  s_8cbef9f0536fb6::t_71f076cca93ada 10-12
+src/api/common/snapshot/requests/outright-event-request.ts
+  s_8cbef9f0536fb6::t_d4560a005b0b68 10-12
+src/api/common/snapshot/requests/outright-fixture-request.ts
+  s_8cbef9f0536fb6::t_b0f29f238c25dc 10-12
+src/api/common/snapshot/requests/outright-league-market-request.ts
+  s_8cbef9f0536fb6::t_e71d2bdd86ace2 10-12
+src/api/common/snapshot/requests/outright-leagues-request.ts
+  s_8cbef9f0536fb6::t_d8dbe1ea272723 10-12
+src/api/common/snapshot/requests/outright-livescore-request.ts
+  s_8cbef9f0536fb6::t_41bccd25e05d03 10-12
+src/api/common/snapshot/requests/outright-market-request.ts
+  s_8cbef9f0536fb6::t_9b798302af08f2 10-12
+src/api/common/snapshot/requests/snapshot-request.ts
+  s_8cbef9f0536fb6::t_c054803da32ae8 10-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "5c16bc87157bd8bfbd35b048682ab3b13143c2d2",
+  "prompts": {},
+  "sessions": {
+    "s_8cbef9f0536fb6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9e456940-d6d5-443d-be8a-fbed02a09bbe",
+        "model": "auto-smart"
+      },
+      "human_author": "shir.b <shir.b@lsports.eu>"
+    }
+  }
+}
