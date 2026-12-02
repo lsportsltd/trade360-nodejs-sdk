@@ -1,0 +1,33 @@
+CHANGELOG.md
+  s_60812b8c9da815::t_e96d0827ff3dee 53-62
+  s_60812b8c9da815::t_e040b89da4a395 8
+test/entities/core-entities/market/bet.spec.ts
+  s_60812b8c9da815::t_88c7e1d53fd649 4
+  s_60812b8c9da815::t_ddabc916c927c2 79-123
+src/entities/core-entities/market/index.ts
+  s_60812b8c9da815::t_427e64215b85e8 11
+src/entities/core-entities/market/bet-settlement-probabilities.ts
+  s_60812b8c9da815::t_25ea389a69a8b2 1-22
+src/entities/core-entities/market/bet.ts
+  s_60812b8c9da815::t_faa84e33521828 1,4,9-12
+package-lock.json
+  s_60812b8c9da815::t_bbdfa4ef6a5f51 3,9
+package.json
+  s_60812b8c9da815::t_2a4f8606f9e80d 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "1d788d7729d51ca396653a8bccc1553c6da613a2",
+  "prompts": {},
+  "sessions": {
+    "s_60812b8c9da815": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "cc5eabbf-3eca-4631-af97-152907d620eb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "lior.a <lior.a@lsports.eu>"
+    }
+  }
+}
