@@ -1,6 +1,7 @@
 import { plainToInstance } from 'class-transformer';
 import { Bet } from '../../../../src/entities/core-entities/market/bet';
 import { BaseBet } from '../../../../src/entities/core-entities/market/base-bet';
+import { BetSettlementProbabilities } from '../../../../src/entities/core-entities/market/bet-settlement-probabilities';
 import { IdTransformationError } from '../../../../src/entities/errors/id-transformation.error';
 
 describe('Bet Entity', () => {
@@ -73,6 +74,51 @@ describe('Bet Entity', () => {
 
     // Test Bet-specific property
     expect(bet.providerBetId).toBe('PB_LARGE');
+  });
+
+  it('should deserialize the settlement probabilities that are set', (): void => {
+    const plain = {
+      Id: 3,
+      Name: '1',
+      BaseLine: '-0.25',
+      SettlementProbabilities: { p_win: 0.42, p_half_lose: 0.25, p_lose: 0.33 },
+    };
+    const bet = plainToInstance(Bet, plain, { excludeExtraneousValues: true });
+
+    expect(bet.settlementProbabilities).toBeInstanceOf(BetSettlementProbabilities);
+    expect(bet.settlementProbabilities?.pWin).toBe(0.42);
+    expect(bet.settlementProbabilities?.pHalfWin).toBeUndefined();
+    expect(bet.settlementProbabilities?.pPush).toBeUndefined();
+    expect(bet.settlementProbabilities?.pHalfLose).toBe(0.25);
+    expect(bet.settlementProbabilities?.pLose).toBe(0.33);
+  });
+
+  it('should deserialize every settlement outcome', (): void => {
+    const plain = {
+      Id: 4,
+      SettlementProbabilities: {
+        p_win: 0.1,
+        p_half_win: 0.2,
+        p_push: 0.3,
+        p_half_lose: 0.15,
+        p_lose: 0.25,
+      },
+    };
+    const bet = plainToInstance(Bet, plain, { excludeExtraneousValues: true });
+
+    expect(bet.settlementProbabilities).toEqual({
+      pWin: 0.1,
+      pHalfWin: 0.2,
+      pPush: 0.3,
+      pHalfLose: 0.15,
+      pLose: 0.25,
+    });
+  });
+
+  it('should leave settlement probabilities undefined when not sent', (): void => {
+    const bet = plainToInstance(Bet, { Id: 5, Name: '1' }, { excludeExtraneousValues: true });
+
+    expect(bet.settlementProbabilities).toBeUndefined();
   });
 
   it('should handle invalid Id values by throwing IdTransformationError', (): void => {
