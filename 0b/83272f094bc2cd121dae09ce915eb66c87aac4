@@ -1,0 +1,24 @@
+CHANGELOG.md
+  s_030d9576b1295f::t_fd033c4fba18e5 55,59
+src/entities/core-entities/market/bet.ts
+  s_030d9576b1295f::t_5cf5b0cc07db1d 1,9-16
+test/entities/core-entities/market/bet.spec.ts
+  s_030d9576b1295f::t_a91d39b9dbec6c 83-85,87-90,92-94,97,100-102,104-106,108
+  s_030d9576b1295f::t_216bdeb5d00918 109-111,117-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "0b83272f094bc2cd121dae09ce915eb66c87aac4",
+  "prompts": {},
+  "sessions": {
+    "s_030d9576b1295f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "5d0d3b18-48a9-4664-9efd-8527c4ef556a",
+        "model": "glm-5p3-flash-high"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
