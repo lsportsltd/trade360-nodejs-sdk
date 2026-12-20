@@ -1,13 +1,17 @@
-import { Expose, Type } from 'class-transformer';
+import { Expose } from 'class-transformer';
 
 import { BaseBet } from './base-bet';
-import { BetSettlementProbabilities } from './bet-settlement-probabilities';
 
 export class Bet extends BaseBet {
   @Expose({ name: 'ProviderBetId' })
   providerBetId?: string;
 
-  @Expose({ name: 'SettlementProbabilities' })
-  @Type(() => BetSettlementProbabilities)
-  settlementProbabilities?: BetSettlementProbabilities;
+  @Expose({ name: 'PushProbability' })
+  pushProbability?: number | null;
+
+  @Expose({ name: 'HalfWinProbability' })
+  halfWinProbability?: number | null;
+
+  @Expose({ name: 'HalfLossProbability' })
+  halfLossProbability?: number | null;
 }

@@ -8,4 +8,3 @@ export * from './provider-market';
 export * from './provider';
 export * from './market-prediction-data';
 export * from './bet-prediction-data';
-export * from './bet-settlement-probabilities';
