@@ -52,11 +52,15 @@ All notable changes to this project will be documented in this file.
 
 ## Version 3.10.14
 
-Adds optional flat settlement probabilities on Asian Handicap bets for feed market updates and snapshot market responses.
+Adds three optional settlement probabilities on Asian Handicap bets for feed market updates and snapshot market responses. `Bet.probability` is unchanged.
 
 ### Added
 
-- **`Bet.pushProbability`** (`PushProbability`), **`Bet.halfWinProbability`** (`HalfWinProbability`), and **`Bet.halfLossProbability`** (`HalfLossProbability`): flat nullable numbers directly on the bet. Sent as explicit `null` when not applicable, unset when omitted.
+- **`Bet.pushProbability`** (`PushProbability`), **`Bet.halfWinProbability`** (`HalfWinProbability`), and **`Bet.halfLossProbability`** (`HalfLossProbability`): optional numbers directly on the bet. They give the chance of a push (stake returned), a half win, or a half loss.
+  - A field with no value is left out of the message and is never sent as `null`. The SDK reads it as `undefined`.
+  - A real value of 0 is sent and reads as `0`. A missing field does not mean 0.
+  - When a newer market update for the same bet leaves a field out, the earlier value no longer applies. Clear that field in your stored bet. Spreading the update over the stored bet (`{ ...stored, ...update }`) keeps the old value.
+  - At the time of this release, values are sent for pre-match only, for packages that receive probabilities: football markets 3, 64 and 65, American football and basketball market 342, and ice hockey market 3.
 
 ---
 
