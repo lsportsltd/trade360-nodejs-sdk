@@ -1,0 +1,19 @@
+CHANGELOG.md
+  s_109800ba51730b::t_be3f0fb11b7c85 55,59-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "beba8e615197045a50573e89b8a1e8b4f601d663",
+  "prompts": {},
+  "sessions": {
+    "s_109800ba51730b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "44932269-a37b-4835-9641-59bbbcf15b49",
+        "model": "default"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
