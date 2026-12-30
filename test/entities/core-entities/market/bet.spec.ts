@@ -75,6 +75,50 @@ describe('Bet Entity', () => {
     expect(bet.providerBetId).toBe('PB_LARGE');
   });
 
+  it('should deserialize the settlement probabilities that are set', (): void => {
+    const plain = {
+      Id: 3,
+      Name: '1',
+      BaseLine: '-0.25',
+      PushProbability: null,
+      HalfWinProbability: 0.42,
+      HalfLossProbability: 0.33,
+    };
+    const bet = plainToInstance(Bet, plain, {
+      excludeExtraneousValues: true,
+      exposeUnsetFields: false,
+    });
+
+    expect(bet.pushProbability).toBeNull();
+    expect(bet.halfWinProbability).toBe(0.42);
+    expect(bet.halfLossProbability).toBe(0.33);
+  });
+
+  it('should deserialize explicit null settlement probabilities', (): void => {
+    const plain = {
+      Id: 4,
+      PushProbability: null,
+      HalfWinProbability: null,
+      HalfLossProbability: null,
+    };
+    const bet = plainToInstance(Bet, plain, {
+      excludeExtraneousValues: true,
+      exposeUnsetFields: false,
+    });
+
+    expect(bet.pushProbability).toBeNull();
+    expect(bet.halfWinProbability).toBeNull();
+    expect(bet.halfLossProbability).toBeNull();
+  });
+
+  it('should leave settlement probabilities undefined when not sent', (): void => {
+    const bet = plainToInstance(Bet, { Id: 5, Name: '1' }, { excludeExtraneousValues: true });
+
+    expect(bet.pushProbability).toBeUndefined();
+    expect(bet.halfWinProbability).toBeUndefined();
+    expect(bet.halfLossProbability).toBeUndefined();
+  });
+
   it('should handle invalid Id values by throwing IdTransformationError', (): void => {
     const invalidValues = [null, undefined, '', '   ', NaN, Infinity, -Infinity];
 

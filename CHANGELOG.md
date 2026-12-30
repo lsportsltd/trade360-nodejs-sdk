@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 
 ## Table of Contents
 
+- [Version 3.10.14](#version-31014)
 - [Version 3.10.13](#version-31013)
 - [Version 3.10.12](#version-31012)
 - [Version 3.10.11](#version-31011)
@@ -46,6 +47,16 @@ All notable changes to this project will be documented in this file.
 ---
 
 ## [Unreleased]
+
+---
+
+## Version 3.10.14
+
+Adds optional flat settlement probabilities on Asian Handicap bets for feed market updates and snapshot market responses.
+
+### Added
+
+- **`Bet.pushProbability`** (`PushProbability`), **`Bet.halfWinProbability`** (`HalfWinProbability`), and **`Bet.halfLossProbability`** (`HalfLossProbability`): flat nullable numbers directly on the bet. Sent as explicit `null` when not applicable, unset when omitted.
 
 ---
 
